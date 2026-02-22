@@ -1,0 +1,51 @@
+TeacherID,Name,Subject,Section,Status,Internal_Score,External_Score,Late_Days,Experience_Yrs
+TID-1000,Ananya Mehta,Social Science,Primary,Resigned,62.4,54.4,19,2
+TID-1001,Ishita Joshi,Mathematics,Middle,Active,68.0,60.0,18,10
+TID-1002,Aarav Sharma,Mathematics,Secondary,Resigned,71.6,62.6,0,8
+TID-1003,Vikram Sharma,Social Science,Secondary,Active,83.0,79.0,16,20
+TID-1004,Rohan Sharma,Hindi,Secondary,Active,62.2,57.2,19,1
+TID-1005,Ishita Sharma,Physics,Middle,Active,86.8,77.8,1,19
+TID-1006,Saanvi Verma,Social Science,Secondary,Resigned,86.4,81.4,8,22
+TID-1007,Ishita Joshi,Physics,Secondary,Active,78.0,72.0,1,20
+TID-1008,Priya Sharma,Social Science,Secondary,Active,84.6,79.6,14,23
+TID-1009,Karan Sharma,Chemistry,Primary,Active,64.2,59.2,9,1
+TID-1010,Saanvi Mehta,English,Middle,Active,63.6,57.6,7,8
+TID-1011,Vikram Verma,Mathematics,Primary,Active,57.0,52.0,14,5
+TID-1012,Priya Verma,Chemistry,Secondary,Active,69.4,60.4,17,12
+TID-1013,Aarav Joshi,Chemistry,Middle,Active,85.6,82.6,17,18
+TID-1014,Saanvi Joshi,Social Science,Secondary,Active,75.8,68.8,14,14
+TID-1015,Vikram Deshmukh,English,Secondary,Active,75.0,66.0,8,20
+TID-1016,Rohan Verma,Mathematics,Secondary,Resigned,80.4,75.4,9,22
+TID-1017,Ishita Mehta,Hindi,Middle,Active,83.0,75.0,5,20
+TID-1018,Amit Joshi,Mathematics,Middle,Active,70.6,68.6,19,8
+TID-1019,Ananya Verma,Social Science,Middle,Active,85.8,78.8,11,14
+TID-1020,Aarav Verma,Social Science,Middle,Active,76.2,68.2,18,21
+TID-1021,Vikram Sharma,English,Middle,Active,71.8,66.8,12,14
+TID-1022,Ananya Sharma,Hindi,Primary,Active,84.6,79.6,15,18
+TID-1023,Saanvi Mehta,Chemistry,Middle,Active,84.4,76.4,13,22
+TID-1024,Karan Joshi,Physics,Primary,Resigned,66.6,63.6,2,3
+TID-1025,Saanvi Patil,Social Science,Secondary,Active,87.2,82.2,19,21
+TID-1026,Meera Sharma,English,Middle,Resigned,88.8,80.8,5,24
+TID-1027,Rohan Patil,Chemistry,Secondary,Active,71.6,67.6,4,8
+TID-1028,Vikram Joshi,English,Middle,Active,87.0,83.0,3,20
+TID-1029,Amit Joshi,Hindi,Primary,Active,73.8,70.8,19,4
+TID-1030,Aarav Sharma,Hindi,Middle,Active,82.2,73.2,10,16
+TID-1031,Vikram Mehta,Mathematics,Secondary,Resigned,59.6,51.6,4,8
+TID-1032,Karan Verma,Hindi,Primary,Active,62.2,60.2,0,6
+TID-1033,Aarav Mehta,Physics,Middle,Active,69.6,62.6,15,8
+TID-1034,Vikram Patil,Social Science,Middle,Active,67.2,64.2,19,6
+TID-1035,Aarav Joshi,Hindi,Secondary,Active,88.2,83.2,11,16
+TID-1036,Amit Deshmukh,English,Secondary,Active,76.4,70.4,15,7
+TID-1037,Meera Patil,English,Middle,Active,96.8,89.8,4,24
+TID-1038,Ananya Mehta,Social Science,Middle,Active,66.6,60.6,13,8
+TID-1039,Aarav Joshi,Mathematics,Middle,Resigned,81.4,76.4,17,12
+TID-1040,Meera Deshmukh,English,Secondary,Active,68.4,64.4,0,7
+TID-1041,Saanvi Verma,Physics,Primary,Active,81.8,72.8,17,19
+TID-1042,Saanvi Verma,Chemistry,Secondary,Active,66.6,62.6,13,3
+TID-1043,Vikram Mehta,Chemistry,Middle,Active,87.2,84.2,19,21
+TID-1044,Vikram Verma,Chemistry,Middle,Active,64.4,56.4,16,7
+TID-1045,Karan Verma,Chemistry,Middle,Active,69.2,63.2,0,6
+TID-1046,Rohan Sharma,Mathematics,Middle,Active,83.6,80.6,8,23
+TID-1047,Aarav Mehta,Social Science,Primary,Resigned,72.6,63.6,13,3
+TID-1048,Rohan Mehta,Hindi,Primary,Active,73.8,68.8,7,14
+TID-1049,Vikram Deshmukh,English,Secondary,Resigned,78.0,75.0,12,20
